@@ -8,10 +8,10 @@ use Flarum\Tags\Tag;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
 use Flarum\User\User;
-use Laminas\Diactoros\StreamFactory;
-use Laminas\Diactoros\UploadedFile;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Contracts\Filesystem\Factory;
+use Laminas\Diactoros\StreamFactory;
+use Laminas\Diactoros\UploadedFile;
 use PHPUnit\Framework\Attributes\Test;
 use Psr\Http\Message\ServerRequestInterface;
 
