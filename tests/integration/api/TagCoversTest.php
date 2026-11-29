@@ -336,7 +336,7 @@ class TagCoversTest extends TestCase
         [$status, $body] = $this->upload('covers', 1, 1, ['cover' => new UploadedFile($stream, strlen($png), UPLOAD_ERR_OK, 'cover.png', 'image/png')]);
 
         $this->assertSame(422, $status);
-        $this->assertStringContainsString('too_many_pixels', json_encode($body));
+        $this->assertSame($this->trans('too_many_pixels'), $body['errors'][0]['detail']);
         $this->assertSame(0, TagCover::query()->count());
     }
 
@@ -356,7 +356,7 @@ class TagCoversTest extends TestCase
             [$status, $body] = $this->upload('covers', 1, 1);
 
             $this->assertSame(422, $status);
-            $this->assertStringContainsString('api.busy', json_encode($body));
+            $this->assertSame($this->trans('busy'), $body['errors'][0]['detail']);
             $this->assertLessThan(1.0, microtime(true) - $started, 'Refused without waiting');
             $this->assertSame(0, TagCover::query()->count());
 
@@ -369,5 +369,11 @@ class TagCoversTest extends TestCase
 
         [$status] = $this->upload('covers', 1, 1);
         $this->assertSame(200, $status, 'Free again once the lock is released');
+    }
+
+    /** A message as the forum renders it: the raw key on Flarum 2.0 (no strings loaded in tests), the English sentence on 2.x (default-language fallback). */
+    private function trans(string $key, array $params = []): string
+    {
+        return $this->app()->getContainer()->make('translator')->trans('ernestdefoe-tag-covers.api.'.$key, $params);
     }
 }
