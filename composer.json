@@ -24,8 +24,9 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\TagCovers\\": "src/"
-        }
+            "ErnestDefoe\\TagCovers\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "extra": {
         "flarum-extension": {
@@ -40,7 +41,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\TagCovers\\Tests\\": "tests/"
+            "ErnestDefoe\\TagCovers\\Tests\\": "tests/"
         }
     },
     "require-dev": {

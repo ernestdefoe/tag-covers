@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\TagCovers\Frontend;
+namespace ErnestDefoe\TagCovers\Frontend;
 
-use Ernestdefoe\TagCovers\CoverStore;
-use Ernestdefoe\TagCovers\TagCover;
+use ErnestDefoe\TagCovers\CoverStore;
+use ErnestDefoe\TagCovers\TagCover;
 use Flarum\Frontend\Document;
 use Flarum\Http\RequestUtil;
 use Flarum\Tags\Tag;

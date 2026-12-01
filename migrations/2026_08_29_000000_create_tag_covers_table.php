@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\TagCovers\CoverStore;
+use ErnestDefoe\TagCovers\CoverStore;
 use Illuminate\Contracts\Container\Container;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Schema\Builder;

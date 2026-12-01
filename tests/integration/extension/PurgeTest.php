@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\TagCovers\Tests\integration\extension;
+namespace ErnestDefoe\TagCovers\Tests\integration\extension;
 
 use Flarum\Extension\ExtensionManager;
 use Flarum\Testing\integration\TestCase;

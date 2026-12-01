@@ -1,9 +1,9 @@
 <?php
 
-use Ernestdefoe\TagCovers\Api\Controller\DeleteCoverController;
-use Ernestdefoe\TagCovers\Api\Controller\UploadCoverController;
-use Ernestdefoe\TagCovers\Api\Resource\TagCoverField;
-use Ernestdefoe\TagCovers\Frontend\AddTagImagery;
+use ErnestDefoe\TagCovers\Api\Controller\DeleteCoverController;
+use ErnestDefoe\TagCovers\Api\Controller\UploadCoverController;
+use ErnestDefoe\TagCovers\Api\Resource\TagCoverField;
+use ErnestDefoe\TagCovers\Frontend\AddTagImagery;
 use Flarum\Extend;
 
 return [

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\TagCovers\Tests\integration\api;
+namespace ErnestDefoe\TagCovers\Tests\integration\api;
 
-use Ernestdefoe\TagCovers\CoverStore;
-use Ernestdefoe\TagCovers\TagCover;
+use ErnestDefoe\TagCovers\CoverStore;
+use ErnestDefoe\TagCovers\TagCover;
 use Flarum\Tags\Tag;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;

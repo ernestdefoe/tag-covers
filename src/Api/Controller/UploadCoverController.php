@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\TagCovers\Api\Controller;
+namespace ErnestDefoe\TagCovers\Api\Controller;
 
-use Ernestdefoe\TagCovers\CoverStore;
+use ErnestDefoe\TagCovers\CoverStore;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

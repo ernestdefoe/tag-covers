@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\TagCovers;
+namespace ErnestDefoe\TagCovers;
 
 use Carbon\Carbon;
 use Flarum\Foundation\ValidationException;

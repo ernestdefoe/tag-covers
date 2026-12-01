@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\TagCovers\Tests\integration\extension;
+namespace ErnestDefoe\TagCovers\Tests\integration\extension;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\QueryException;

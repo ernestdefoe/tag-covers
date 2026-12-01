@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\TagCovers\Api\Resource;
+namespace ErnestDefoe\TagCovers\Api\Resource;
 
-use Ernestdefoe\TagCovers\CoverStore;
-use Ernestdefoe\TagCovers\TagCover;
+use ErnestDefoe\TagCovers\CoverStore;
+use ErnestDefoe\TagCovers\TagCover;
 use Flarum\Api\Schema;
 
 /**
