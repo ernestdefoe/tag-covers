@@ -60,10 +60,11 @@ not depend on any particular theme.
 
 ```bash
 composer require ernestdefoe/tag-covers
+php flarum extension:enable ernestdefoe-tag-covers
 php flarum cache:clear
 ```
 
-Then enable **Tag Covers** in the admin panel.
+Enabling runs its migrations; you can enable **Tag Covers** in the admin panel instead of with the command.
 
 ## Updating
 
